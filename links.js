@@ -5,8 +5,8 @@
    - 같은 이름의 칸은 여러 페이지에서 같이 써요 (오른쪽에 어느 페이지에 나오는지 적어 뒀어요).
 */
 window.LINKS = {
-  "소띠 곁에 두면 좋은 아이템": "https://influencers.coupang.com/s/trenz?track=20X8Mi4BshUUDL1g23VndBEs9RjUarevV02j1Z-74J331IqmoE7oMrowylt0i1v91JPJnULz25e4u2_WDInQ8nCz_orKMfJ055A_s0yFDlV_38jwYOKrT4FIu6nHC4iZ36Eh9c2Z_EfmfGwwdaSdNnPb6BcFc9NKX1C-D0JvUML1MZyeZA==",  /* 소띠 */
-  "삼재 마지막 해 곁에 두면 좋은 아이템": "https://influencers.coupang.com/s/trenz?track=20X8Mi4BshUUDL1g23VndBEs9RjUarevV02j1Z-74J331IqmoE7oMrowylt0i1v91JPJnULz25e4u2_WDInQ8nCz_orKMfJ055A_s0yFDlV_38jwYOKrT4FIu6nHC4iZ36Eh9c2Z_EfmfGwwdaSdNnPb6BcFc9NKX1C-D0JvUML1MZyeZA==",  /* 삼재 */
+  "소띠 곁에 두면 좋은 아이템": "https://influencers.coupang.com/s/trenz?track=CrE6PNKiWVejtyAEChUuZS0iw7jUxuJ97u3KbhorYhM_NtXJ3W9JGkM2rvdhMgSuqyxL7h5xZSCtezm7oBmbncrDHtIxRBJ0Q5Grlgai8BsYjUWlCbU3lk87fNg4NRNnZSD0bxk8xU6qVo_O4_6xP6gfWrbGQ8bZhgO2LBObq4pz-0f7bA==",  /* 소띠 */
+  "삼재 마지막 해 곁에 두면 좋은 아이템": "https://influencers.coupang.com/s/trenz?track=IbNm_9tfYycdzSMzIeGMi7NVZvbfpm-i4dt7C54j0Zzcm5MT8SewnJtlMyGtSGPuIsKrJ2LfO8lh7h61yBTINAj7oM752iudXJ6yTw5EjqwF2aDGInd6tZG49Aw6rfo2YVHcZpC_ouThJhYJ22POoZ7-gGZL2BDMOEnDMPs2kSWOq3Xsgw==",  /* 삼재 */
   "말띠 곁에 두면 좋은 아이템": "https://influencers.coupang.com/s/trenz?track=20X8Mi4BshUUDL1g23VndBEs9RjUarevV02j1Z-74J331IqmoE7oMrowylt0i1v91JPJnULz25e4u2_WDInQ8nCz_orKMfJ055A_s0yFDlV_38jwYOKrT4FIu6nHC4iZ36Eh9c2Z_EfmfGwwdaSdNnPb6BcFc9NKX1C-D0JvUML1MZyeZA==",  /* 말띠 */
   "뱀띠 곁에 두면 좋은 아이템": "https://influencers.coupang.com/s/trenz?track=20X8Mi4BshUUDL1g23VndBEs9RjUarevV02j1Z-74J331IqmoE7oMrowylt0i1v91JPJnULz25e4u2_WDInQ8nCz_orKMfJ055A_s0yFDlV_38jwYOKrT4FIu6nHC4iZ36Eh9c2Z_EfmfGwwdaSdNnPb6BcFc9NKX1C-D0JvUML1MZyeZA==",  /* 뱀띠 */
 };
