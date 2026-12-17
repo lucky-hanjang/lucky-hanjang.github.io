@@ -16,5 +16,5 @@ window.LINKS = {
   "쥐띠·소띠·호랑이띠 곁에 두면 좋은 아이템": "https://influencers.coupang.com/s/trenz?track=19ElCY0DfZpYrZ1e16rfNGt1cq6yEeMHEiIGairggH_a7oIUs01oUmaJrZFNnFmcfRAk25jdcOjIcEsaapd6UFfsJU2x5SVQYOyxZHug3ahTSmjZlPgMfj716D9Ws3jbiw_Gjg0RGpep5biVgfuUTdmuFUiWplzX2bZqTEAeS7HeJs_S7A==",  /* 통장 */
   "토끼띠·용띠·원숭이띠 곁에 두면 좋은 아이템": "https://influencers.coupang.com/s/trenz?track=dvWdqgTyz9hFodvLdgmO7xO9qx8jbhiC7elneevVl_n1KPgkmu10yhr5EYihcfI2lMqAICdRsVnYCXhh44cAWN1C8I80XL9RK4zw4bkd9WopSKypiJli06GMb9TOYD6XTFlkfijFTzJKYRWJ59eCDSYL3OpXg1JzLET_81oaJ6hJBCDuHg==",  /* 연락 */
   "말띠·원숭이띠·닭띠 곁에 두면 좋은 아이템": "https://influencers.coupang.com/s/trenz?track=A1xC_04c11GWzsGzAwWMJ3eoo-SGCAofPCTOeZ3xsyjCPLzt6dNQC5OFCv67LVvxPBCXhCOxNezGs3UyjFzylAh5GJKnPJuA4znFwp0oUrIGz5S7_aiqrIQgu-1sfbu4DcElG8MWfBlZHOo-jYskGkYnx_F_F9q51CcGDL9uAFwAWkrjrA==",  /* 인연 */
-  "양띠·토끼띠·돼지띠 곁에 두면 좋은 아이템": "",  /* 정리 */
+  "양띠·토끼띠·돼지띠 곁에 두면 좋은 아이템": "https://influencers.coupang.com/s/trenz?track=QAWfLNSHgE_M9HGiQKsm2k2YfOZ6AzLp9L4Jm2fqlYUpoVx5wM8xphVZtMtIB57LlJN-OeFGGox62F3HrV7GHiyJr13kS0CDrFw5EAJekNTJXWmL1boRM8xsvQ-favxCmFkbKbS9RcfszePgoRYWEyR-vvSJOq20DHjDd8S5COtIf7uamg==",  /* 정리 */
 };
